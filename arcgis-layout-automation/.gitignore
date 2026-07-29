@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.env
+.venv/
+venv/
+
+# ArcGIS local files
+*.lock
+*.sr.lock
+*.aprx~
+*.atbx~
+*.gdb/
+
+# Generated map outputs
+outputs/
+exports/
+*.pdf

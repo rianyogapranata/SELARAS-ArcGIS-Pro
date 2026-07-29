@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.env
+.venv/
+venv/
+
+# GIS data and generated deliverables
+data/private/
+data/raw/
+outputs/
+exports/
+*.pdf
+*.png
+*.tif
+*.tiff
+*.gdb/
